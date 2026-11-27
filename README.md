@@ -2,7 +2,7 @@
 
 **Centro Universitário SATC · Arquitetura de Software**  
 Avaliação de Sistemas Distribuídos · Prof.ª Dra. Kajiana Nuernberg Sartor Vidotto  
-**Grupo** — Camila da Rosa, Gabriele Moraes e Letigia Juvencio
+**Grupo** — Camila da Rosa, Gabriele Moraes e Leticia Juvencio
 
 ## Documento de requisitos
 

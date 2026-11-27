@@ -16,7 +16,7 @@ SERVICOS = ("voluntarios", "objetos", "ordens", "laudos")
 
 class Fluxo(unittest.TestCase):
     def setUp(self):
-        self.pasta = tempfile.TemporaryDirectory()
+        self.pasta = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
         self.addCleanup(self.pasta.cleanup)
         self.processos = {}
         self.portas = {}
