@@ -1,0 +1,61 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "servico_voluntarios (porta 5001)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/servico_voluntarios/app.py",
+      "cwd": "${workspaceFolder}/servico_voluntarios",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+    {
+      "name": "servico_objetos (porta 5002)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/servico_objetos/app.py",
+      "cwd": "${workspaceFolder}/servico_objetos",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+    {
+      "name": "servico_ordens (porta 5003)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/servico_ordens/app.py",
+      "cwd": "${workspaceFolder}/servico_ordens",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+    {
+      "name": "servico_laudos (porta 5004)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/servico_laudos/app.py",
+      "cwd": "${workspaceFolder}/servico_laudos",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Iniciar os 4 serviços",
+      "configurations": [
+        "servico_voluntarios (porta 5001)",
+        "servico_objetos (porta 5002)",
+        "servico_ordens (porta 5003)",
+        "servico_laudos (porta 5004)"
+      ],
+      "stopAll": true
+    }
+  ]
+}

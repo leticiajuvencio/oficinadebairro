@@ -1,0 +1,41 @@
+services:
+  - type: web
+    name: oficina-bairro-voluntarios
+    rootDir: servico_voluntarios
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT app:app
+    healthCheckPath: /api/health
+  - type: web
+    name: oficina-bairro-objetos
+    rootDir: servico_objetos
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT app:app
+    healthCheckPath: /api/health
+  - type: web
+    name: oficina-bairro-ordens
+    rootDir: servico_ordens
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT app:app
+    healthCheckPath: /api/health
+    envVars:
+      - key: VOLUNTARIOS_URL
+        sync: false
+      - key: OBJETOS_URL
+        sync: false
+  - type: web
+    name: oficina-bairro-laudos
+    rootDir: servico_laudos
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT app:app
+    healthCheckPath: /api/health
+    envVars:
+      - key: ORDENS_URL
+        sync: false
