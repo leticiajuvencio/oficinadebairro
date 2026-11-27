@@ -112,4 +112,15 @@ Crie um Web Service por pasta. Use o nome da pasta na opção **Root Directory**
 
 ### Entrega
 
-A ficha preenchida está em **Ficha_Rascunho_Oficina.pdf**. A publicação e a validação online estão pendentes. Após publicar, registre aqui as quatro URLs reais. Envie ao portal os links do GitHub e do Render junto com o ZIP dos fontes até 27/11/2026 às 23h59.
+A ficha preenchida está em **Ficha_Rascunho_Oficina.pdf**. Os quatro serviços estão publicados no Render. A sequência 01 a 07 da pasta Integrações foi validada nesses endereços.
+
+| Serviço | URL pública |
+|---|---|
+| Voluntários | https://oficina-bairro-voluntarios.onrender.com |
+| Objetos | https://oficina-bairro-objetos.onrender.com |
+| Ordens | https://oficina-bairro-ordens.onrender.com |
+| Laudos | https://oficina-bairro-laudos.onrender.com |
+
+Repositório: https://github.com/leticiajuvencio/oficinadebairro
+
+Envie ao portal os links do GitHub e do Render junto com o ZIP dos fontes até 27/11/2026 às 23h59.
